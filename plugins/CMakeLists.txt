@@ -68,6 +68,7 @@ add_obs_plugin(
     PLATFORMS WINDOWS LINUX
     ARCHITECTURES x64 x86_64
 )
+add_obs_plugin(obs-shaderfilter)
 add_obs_plugin(obs-text PLATFORMS WINDOWS)
 add_obs_plugin(obs-transitions)
 add_obs_plugin(
