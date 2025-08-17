@@ -10,6 +10,3 @@
 [submodule "plugins/obs-shaderfilter"]
 	path = plugins/obs-shaderfilter
 	url = git@github.com:exeldro/obs-shaderfilter.git
-[submodule "frontend/plugins/obs-ssp"]
-	path = frontend/plugins/obs-ssp
-	url = git@github.com:summershrimp/obs-ssp.git
